@@ -18,17 +18,17 @@ AddressEntryTest - The AddressEntryTest class runs test cases for the AddressEnt
 #Section B: JavaDoc URL
 http://csweb01.csueastbay.edu/~cd4399/project1/project1/JavaDoc/
 #Section C: UML/Design
-![UML Design](imagesFolder/umlDesign.png)
+![UML Design](https://github.com/vojenny/AddressBookApplication/blob/master/imagesFolder/umlDesign.png)
 #Section D: Working Screenshots
 ##D.1: Working Instance 1
-![Working Instance 1](imagesFolder/workingInstance1.png)
+![Working Instance 1](https://github.com/vojenny/AddressBookApplication/blob/master/imagesFolder/workingInstance1.png)
 ##D.2: Working Instance 2
-![Working Instance 2](imagesFolder/workingInstance2.png)
+![Working Instance 2](https://github.com/vojenny/AddressBookApplication/blob/master/imagesFolder/workingInstance2.png)
 ##D.3: Working Instance 3
-![Working Instance 3](imagesFolder/workingInstance3.png)
+![Working Instance 3](https://github.com/vojenny/AddressBookApplication/blob/master/imagesFolder/workingInstance3.png)
 ##D.4: Working Instance 4
-![Working Instance 2](imagesFolder/workingInstance4.png)
+![Working Instance 4](https://github.com/vojenny/AddressBookApplication/blob/master/imagesFolder/workingInstance4.png)
 #Section E: Commit History
-![Working Instance 2](imagesFolder/commitHistory.png)
+![Commit History](https://github.com/vojenny/AddressBookApplication/blob/master/imagesFolder/commitHistory.png)
 #Section F: Demonstrate Project
 
