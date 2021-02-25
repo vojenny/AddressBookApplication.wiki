@@ -16,16 +16,19 @@ AddressBookTest - The AddressBookTest class runs test cases for the AddressBook 
 AddressEntryTest - The AddressEntryTest class runs test cases for the AddressEntryTest class. The java class in incomplete.
 
 #Section B: JavaDoc URL
-
+http://csweb01.csueastbay.edu/~cd4399/project1/project1/JavaDoc/
 #Section C: UML/Design
-
+![UML Design](imagesFolder/Screen Shot 2021-02-25 at 7.52.08 AM.png)
 #Section D: Working Screenshots
 ##D.1: Working Instance 1
+![Working Instance 1](imagesFolder/Screen Shot 2021-02-25 at 7.57.33 AM.png)
 ##D.2: Working Instance 2
+![Working Instance 2](imagesFolder/Screen Shot 2021-02-25 at 7.59.47 AM.png)
 ##D.3: Working Instance 3
+![Working Instance 3](imagesFolder/Screen Shot 2021-02-25 at 8.00.52 AM.png)
 ##D.4: Working Instance 4
-
+![Working Instance 2](imagesFolder/Screen Shot 2021-02-25 at 8.02.26 AM.png)
 #Section E: Commit History
-
+![Working Instance 2](imagesFolder/Screen Shot 2021-02-25 at 7.57.33 AM.png)
 #Section F: Demonstrate Project
 
